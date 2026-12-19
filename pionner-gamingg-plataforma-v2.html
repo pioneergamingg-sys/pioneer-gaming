@@ -29,6 +29,8 @@ button,input,select,textarea{font:inherit}button{cursor:pointer}.app{display:gri
 </div>
 <script>
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+ const SUPABASE_URL = "https://egjhwsjylxqkaramdcqm.supabase.co";
+const SUPABASE_KEY = "sb_publishable_kZFXhqHZuhf8P7tKjk4bUQ_6mYIHMKq";
 const read=k=>JSON.parse(localStorage.getItem('pg_'+k)||'[]'), save=(k,v)=>localStorage.setItem('pg_'+k,JSON.stringify(v));
 let page='inicio', uploads=[];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
